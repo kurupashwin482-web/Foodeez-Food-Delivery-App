@@ -16,9 +16,9 @@
 #include "utils/TimeUtils.h"
 using namespace std;
 
-class TomatoApp {
+class FoodeezApp {
 public:
-    TomatoApp() {
+    FoodeezApp() {
         initializeRestaurants();
     }
 
